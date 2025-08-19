@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import Profile from "./pages/Profile";
 import Login from "./pages/Login";
 import { AuthProvider } from "./context/AuthContext";
+import { Toaster } from "./components/ui/toaster";
 
 function App() {
   return (
