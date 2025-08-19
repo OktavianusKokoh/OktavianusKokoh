@@ -20,6 +20,7 @@ function App() {
               <Route path="profile/:username" element={<Profile />} />
             </Route>
           </Routes>
+          <Toaster />
         </div>
       </BrowserRouter>
     </AuthProvider>
