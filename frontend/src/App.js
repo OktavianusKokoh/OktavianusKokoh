@@ -3,6 +3,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import HomePage from './components/HomePage';
 import Dashboard from './components/Dashboard';
+import RepositoryPage from './components/RepositoryPage';
+import ProfilePage from './components/ProfilePage';
 import './App.css';
 
 function App() {
@@ -13,7 +15,8 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/dashboard" element={<Dashboard />} />
-          {/* Additional routes will be added here */}
+          <Route path="/:owner/:repoName" element={<RepositoryPage />} />
+          <Route path="/:username" element={<ProfilePage />} />
         </Routes>
       </BrowserRouter>
     </div>
