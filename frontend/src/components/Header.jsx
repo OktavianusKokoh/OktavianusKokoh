@@ -202,14 +202,18 @@ const Header = () => {
                 <p className="text-sm font-medium text-white">{mockUser.name}</p>
                 <p className="text-xs text-gray-400">{mockUser.login}</p>
               </div>
-              <DropdownMenuItem className="text-white hover:bg-gray-700">
-                <Users className="w-4 h-4 mr-2" />
-                Your profile
-              </DropdownMenuItem>
-              <DropdownMenuItem className="text-white hover:bg-gray-700">
-                <Book className="w-4 h-4 mr-2" />
-                Your repositories
-              </DropdownMenuItem>
+              <Link to={`/${mockUser.login}`}>
+                <DropdownMenuItem className="text-white hover:bg-gray-700">
+                  <Users className="w-4 h-4 mr-2" />
+                  Your profile
+                </DropdownMenuItem>
+              </Link>
+              <Link to="/dashboard">
+                <DropdownMenuItem className="text-white hover:bg-gray-700">
+                  <Book className="w-4 h-4 mr-2" />
+                  Your repositories
+                </DropdownMenuItem>
+              </Link>
               <DropdownMenuItem className="text-white hover:bg-gray-700">
                 <Star className="w-4 h-4 mr-2" />
                 Your stars
